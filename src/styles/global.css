@@ -63,3 +63,15 @@ body {
         background-color: var(--color-accent-950);
     }
 }
+/* 行内代码换行 */
+.prose :not(pre) > code {
+    overflow-wrap: anywhere;
+}
+
+@media (width < 48rem) {
+    .prose pre,
+    .prose pre code {
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+    }
+}
